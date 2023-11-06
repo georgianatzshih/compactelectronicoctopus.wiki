@@ -1,0 +1,12 @@
+*CompactElectronicOctopus*     
+       
+_~initially created as a submission for Durhack 2023, (will be) completed afterwards for personal satisfaction :))_
+
+bq.  *personal goal:* increase familiarity with DNN models and understand how the model could be applied
+*other aims:* create a simple GUI using TaiPy, data is hard to digest and access in code
+
+
+***
+
+
+*project brief: provided with large datasets and tasked with creating a tool for traders*
